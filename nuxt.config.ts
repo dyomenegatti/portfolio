@@ -1,9 +1,7 @@
 import tailwindcss from '@tailwindcss/vite'
 
 export default defineNuxtConfig({
-  modules: [
-    '@nuxt/fonts',
-  ],
+  modules: ['@nuxt/fonts', '@nuxt/icon'],
 
   vite: {
     plugins: [

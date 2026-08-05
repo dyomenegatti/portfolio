@@ -1,45 +1,30 @@
 @import 'tailwindcss';
 
-@variant dark (&:where(.dark, .dark *));
-
 @theme {
+  --color-bg: #0b0b1a;
+  --color-card: #12122a;
+  --color-surface: #1a1a38;
+  --color-surface-2: #1c1a42;
+  --color-border: #252550;
+
+  --color-primary: #5b4ef8;
+
+  --color-fg: #eeeeff;
+  --color-fg-2: #a0a0c8;
+  --color-muted: #7070a8;
+  --color-muted-2: #505080;
+
+  --color-secondary: #a78bfa;
+
+  --color-nav-bg: rgba(11, 11, 26, 0.9);
+  --color-nav-border: #252550;
+
+  --color-input-bg: #0f0f22;
+  --color-terminal-bg: #0f0f22;
+
   --font-heading: 'Outfit', sans-serif;
   --font-body: 'Inter', sans-serif;
-  --font-mono: 'JetBrains Mono', monospace;
-}
-
-:root {
-  --c-bg: #f8f9fc;
-  --c-card: #ffffff;
-  --c-surface: #eef0f7;
-  --c-surface2: #f0effe;
-  --c-border: #e5e7f0;
-  --c-fg: #0f0f1a;
-  --c-fg2: #4b5563;
-  --c-muted: #6b7280;
-  --c-muted2: #9ca3af;
-  --c-secondary-text: #3d3580;
-  --c-nav-bg: rgba(255, 255, 255, 0.9);
-  --c-nav-border: #e5e7f0;
-  --c-input-bg: #ffffff;
-  --c-terminal-bg: #ffffff;
-}
-
-.dark {
-  --c-bg: #0b0b1a;
-  --c-card: #12122a;
-  --c-surface: #1a1a38;
-  --c-surface2: #1c1a42;
-  --c-border: #252550;
-  --c-fg: #eeeeff;
-  --c-fg2: #a0a0c8;
-  --c-muted: #7070a8;
-  --c-muted2: #505080;
-  --c-secondary-text: #a78bfa;
-  --c-nav-bg: rgba(11, 11, 26, 0.9);
-  --c-nav-border: #252550;
-  --c-input-bg: #0f0f22;
-  --c-terminal-bg: #0f0f22;
+  --font-code: 'JetBrains Mono', monospace;
 }
 
 * {
@@ -51,11 +36,8 @@ html {
 }
 
 body {
-  background-color: var(--c-bg);
-  color: var(--c-fg);
+  background-color: var(--color-bg);
+  color: var(--color-fg);
   font-family: var(--font-body);
   -webkit-font-smoothing: antialiased;
-  transition:
-    background-color 0.3s ease,
-    color 0.3s ease;
 }
