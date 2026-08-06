@@ -1,7 +1,7 @@
 <template>
     <span
         :class="[
-            'flex items-center rounded-full text-sm px-4 py-1',
+            'flex items-center rounded-full text-sm',
             variantClasses[variant]
         ]"
     >

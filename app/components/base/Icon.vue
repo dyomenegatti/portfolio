@@ -1,7 +1,7 @@
 <template>
     <div
         :class="[
-            'w-14 h-14 rounded-2xl flex items-center justify-center border border-border transition hover:scale-105',
+            'w-10 h-10 rounded-2xl flex items-center justify-center border border-border transition hover:scale-105',
             variantClasses[variant]
         ]"
         :style="{ color }"
@@ -10,7 +10,7 @@
         <Icon
             v-if="icon"
             :name="icon"
-            class="w-6 h-6"
+            class="cursor-pointer"
         />
 
         <img
@@ -35,22 +35,18 @@ defineProps({
         type: String,
         default: null
     },
-
     color: {
         type: String,
         default: 'currentColor'
     },
-
     icon: {
         type: String,
         default: null
     },
-
     image: {
         type: String,
         default: null
     },
-
     variant: {
         type: String,
         default: 'primary',
