@@ -17,7 +17,7 @@ export const navigationLinks = [
     {
         id: 4,
         label: 'Projetos',
-        href: 'projects',
+        href: '#projects',
     },
     {
         id: 5,
