@@ -21,7 +21,7 @@ export const competencies = [
     },
     {
         id: 6, 
-        title: 'Testing (Vitest)'
+        title: 'Unit Test'
     },
     {
         id: 7, 

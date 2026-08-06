@@ -1,9 +1,9 @@
 <template>
-  <section class="py-16 md:py-24 bg-ink-800">
-    <div class="container px-10 mx-auto">
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+  <section id="skills" class="py-16 md:py-24">
+    <div class="container px-24 mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
         <div class="flex flex-col justify-start items-start gap-6">
-            <BaseBadge class="uppercase">Skills</BaseBadge>
+            <BaseBadge class="uppercase py-2 px-4">Skills</BaseBadge>
 
             <div class="text-3xl">Nível de conhecimento</div>
 
@@ -23,7 +23,7 @@
                         </span>
                     </div>
 
-                    <div class="h-2 w-full overflow-hidden rounded-full bg-ink-600">
+                    <div class="h-2 w-full overflow-hidden rounded-full bg-surface">
                         <div
                             class="h-full rounded-full bg-primary transition-all duration-500"
                             :style="{ width: `${skill.level}%` }"
@@ -33,19 +33,23 @@
             </div>
         </div>
 
-        <div class="flex flex-col items-center justify-center lg:justify-en gap-6">
-          <div class="text-2xl">Outras competências</div>
+        <div class="flex flex-col items-center justify-center gap-6">
+            <div class="text-2xl">Outras competências</div>
 
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-            <div
-                v-for="item in competencies"
-                :key="item.id"
-                class="bg-card border border-fg/12 rounded-xl px-2 py-4 flex items-center gap-3"
-            >
-                <Icon name="lucide:circle-small" class="w-4 h-4 text-primary" />
-                {{ item.title }}
+            <div class="grid grid-cols-2 max-[980px]:grid-cols-1 gap-6 items-center">
+                <div
+                    v-for="item in competencies"
+                    :key="item.id"
+                    class="bg-card border border-fg/12 rounded-xl px-2 py-4 flex items-center gap-3"
+                >
+                    <Icon
+                        name="lucide:circle-small"
+                        class="w-4 h-4 text-primary"
+                    />
+
+                    {{ item.title }}
+                </div>
             </div>
-          </div>
         </div>
       </div>
     </div>
