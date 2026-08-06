@@ -20,7 +20,15 @@
 
                     <div class="flex items-center justify-center gap-2">
                         <BaseButton @click="scrollToProjects"> Ver Projetos </BaseButton>
-                        <BaseButton variant="ghost" @click="abrirWhatsapp"> Entrar em Contato </BaseButton>
+                        <a
+                            href="mailto:seuemail@email.com?subject=Contato%20pelo%20portfólio"
+                            class="inline-flex"
+                        >
+                            <BaseButton variant="ghost">
+                                Fale comigo
+                                <Icon name="mdi:arrow-right"/>
+                            </BaseButton>
+                        </a>
                     </div>
 
                     <div class="flex items-center justify-center">
@@ -95,14 +103,6 @@ import { contactLinks } from '~/data/contactLinks';
 
 function openLink(url) {
     window.open(url, '_blank');
-}
-
-function abrirWhatsapp() {
-  const numero = '19978192679'
-  const mensagem = encodeURIComponent('Olá, Dyovana! Vi seu portfólio e entrei em contato porque gostaria de conversar sobre um projeto. Podemos falar?')
-  const link = `https://wa.me/${numero}?text=${mensagem}`
-
-  window.open(link, '_blank', 'noopener,noreferrer')
 }
 
 function scrollToProjects() {

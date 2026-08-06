@@ -18,22 +18,19 @@
         </div>
 
         <div class="flex items-center gap-3">
-            <BaseButton @click="abrirWhatsapp">
-                Fale comigo
-                <Icon name="mdi:arrow-right"/>
-            </BaseButton>
+            <a
+                href="mailto:seuemail@email.com?subject=Contato%20pelo%20portfólio"
+                class="inline-flex"
+            >
+                <BaseButton>
+                    Fale comigo
+                    <Icon name="mdi:arrow-right"/>
+                </BaseButton>
+            </a>
         </div>
     </nav> 
 </template>
 
 <script setup>
 import { navigationLinks } from '~/data/navigationLinks';
-
-function abrirWhatsapp() {
-  const numero = '19978192679'
-  const mensagem = encodeURIComponent('Olá, Dyovana! Vi seu portfólio e entrei em contato porque gostaria de conversar sobre um projeto. Podemos falar?')
-  const link = `https://wa.me/${numero}?text=${mensagem}`
-
-  window.open(link, '_blank', 'noopener,noreferrer')
-}
 </script>
