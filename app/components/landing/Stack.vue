@@ -1,9 +1,9 @@
 <template>
-  <section class="py-16 md:py-24 bg-ink-800">
+  <section id="stack" class="py-16 md:py-24">
     <div class="container px-10 mx-auto">
       <div class="grid grid-cols-1 md:grid-cols-1 gap-12 items-center">
         <div class="flex flex-col items-center justify-center lg:justify-en gap-6">
-            <BaseBadge class="uppercase">stack</BaseBadge>
+            <BaseBadge class="uppercase py-2 px-4">stack</BaseBadge>
 
             <div class="text-2xl">Ferramentas que uso</div>
 
