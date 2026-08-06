@@ -1,5 +1,5 @@
 <template>
-  <section class="py-16 md:py-24 bg-ink-800">
+  <section id="about" class="py-16 md:py-24">
     <div class="container px-10 mx-auto">
       <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
         <div class="flex flex-col justify-start items-start gap-6">
@@ -34,12 +34,7 @@
 
                   <p class="pl-4">
                     focus:
-                    <span class="text-emerald-500">"Frontend Development"</span>,
-                  </p>
-
-                  <p class="pl-4">
-                    passion:
-                    <span class="text-emerald-500">"interfaces que encantam"</span>,
+                    <span class="text-emerald-500">"Software Engineer"</span>,
                   </p>
 
                   <p>
@@ -69,21 +64,19 @@
         </div>
 
         <div class="flex flex-col items-center justify-center lg:justify-en gap-6">
-          <BaseBadge class="uppercase">Sobre mim</BaseBadge>
+          <BaseBadge class="uppercase py-2 px-4">Sobre mim</BaseBadge>
 
           <div class="text-2xl">De curiosidade a código</div>
 
           <div class="flex flex-col gap-3">
             <div class="text-fg-2">
-              Minha jornada na tecnologia começou por pura curiosidade - eu queria entender como sites funcionavam por dentro.
-              O que era pra ser um hobbie virou uma paixão que hoje é minha profissão.
+              Minha jornada na tecnologia começou por curiosidade: eu queria entender como os sistemas funcionavam por trás das interfaces. O que começou como um hobby se transformou em uma profissão e, principalmente, em uma vontade constante de aprender e construir coisas melhores.
             </div>
             <div class="text-fg-2">
-              Me especializei em Front-end porque acredito que a interface é onde a tecnologia encontra as pessoas. É ali, nos pixels,
-              nas animações e nas interações, que um produto pode emocionar ou frustrar um usuário. E eu escolho emocionar.
+              Hoje, atuo como desenvolvedora Full Stack, com experiência em Vue.js, Nuxt, React, TypeScript, Laravel e PostgreSQL. Gosto de entender o problema como um todo — da experiência do usuário à arquitetura, das regras de negócio à implementação.
             </div>
             <div class="text-fg-2">
-              Trabalho com Vue.js, Nuxt, React e TypeScript no dia a dia, sempre com foco em performance, acessibilidade e código limpo.
+              Acredito que bons softwares vão além de funcionar. Eles precisam ser bem estruturados, performáticos, acessíveis e fáceis de evoluir. É esse equilíbrio entre tecnologia, produto e experiência que busco levar para tudo o que construo.
             </div>
           </div>
         </div>
