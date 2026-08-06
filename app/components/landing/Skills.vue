@@ -49,10 +49,7 @@
                             :key="item.id"
                             class="flex items-center gap-3 p-3.5 rounded-xl transition-all duration-200 group hover:border-primary cursor-default bg-card border border-fg/12"
                         >
-                            <Icon
-                                :name="item.icon"
-                                class="text-primary text-base"
-                            />
+                            <BaseIcon icon="lucide:circle-small" variant="link"/>
 
                             <span class="text-sm font-medium text-fg-2">
                                 {{ item.title }}
