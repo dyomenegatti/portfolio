@@ -1,10 +1,10 @@
 <template>
-    <section class="py-16 md:py-24">
-        <div class="container px-10 mx-auto">
-            <div class="grid grid-cols-1 gap-12 items-center">
+    <section id="career" class="py-16 md:py-24">
+        <div class="container px-24 mx-auto">
+            <div class="grid grid-cols-1 gap-6 items-center">
 
                 <div class="flex flex-col items-center justify-center gap-6">
-                    <BaseBadge class="uppercase">
+                    <BaseBadge class="uppercase py-2 px-4">
                         Carreira
                     </BaseBadge>
 
@@ -43,7 +43,7 @@
 
                             <div class="flex flex-col gap-2">
                                 <span class="text-sm font-medium text-primary">
-                                    {{ item.date }}
+                                    {{ item.company }}
                                 </span>
 
                                 <h3 class="text-lg font-semibold text-fg">
@@ -51,7 +51,7 @@
                                 </h3>
 
                                 <span class="text-sm text-fg-2">
-                                    {{ item.subtitle }}
+                                    {{ item.date }}
                                 </span>
 
                                 <ul class="mt-3 flex flex-col gap-2">
