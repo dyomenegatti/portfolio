@@ -1,7 +1,7 @@
 <template>
   <section id="about" class="py-16 md:py-24">
-    <div class="container px-10 mx-auto">
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+    <div class="container px-24 mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
         <div class="flex flex-col justify-start items-start gap-6">
             <div class="relative">
               <div class="space-y-6 rounded-3xl border border-border p-8 shadow-sm">
