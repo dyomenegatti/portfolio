@@ -1,5 +1,5 @@
 <template>
-    <nav class="sticky top-0 z-50 bg-ink-900 w-full flex justify-between items-center px-4 md:px-8 py-4 shadow-lg">
+    <nav class="sticky top-0 z-50 bg-bg w-full flex justify-between items-center px-4 md:px-8 py-4 shadow-lg border-b border-fg-2/10">
         <div class="flex items-center gap-2">
             <a href="#" class="font-display font-bold text-lg">
                 dyo<span class="text-primary">.</span>dev
@@ -31,7 +31,7 @@ import { navigationLinks } from '~/data/navigationLinks';
 
 function abrirWhatsapp() {
   const numero = '19978192679'
-  const mensagem = encodeURIComponent('Olá.')
+  const mensagem = encodeURIComponent('Olá, Dyovana! Vi seu portfólio e entrei em contato porque gostaria de conversar sobre um projeto. Podemos falar?')
   const link = `https://wa.me/${numero}?text=${mensagem}`
 
   window.open(link, '_blank', 'noopener,noreferrer')

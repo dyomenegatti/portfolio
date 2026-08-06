@@ -7,21 +7,21 @@ export const navigationLinks = [
     {
         id: 2,
         label: 'Tecnologias',
-        href: '#tech',
+        href: '#stack',
     },
     {
         id: 3,
         label: 'Experiência',
-        href: '#expecience',
+        href: '#career',
     },
     {
         id: 4,
         label: 'Projetos',
-        href: '#project',
+        href: 'projects',
     },
     {
         id: 5,
         label: 'Habilidades',
-        href: '#habilities',
+        href: '#skills',
     },
 ];
