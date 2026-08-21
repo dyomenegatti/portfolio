@@ -28,6 +28,7 @@ export default defineNuxtConfig({
         'mdi:mail',
         'mdi:github',
         'mdi:linkedin',
+        'mdi:open-in-new',
         'lucide:mail',
         'lucide:circle-small',
     ],

@@ -63,6 +63,19 @@
 
                                         GitHub
                                     </a>
+                                    <a
+                                        :href="project.demo"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        class="flex items-center gap-2 text-sm text-fg-2 transition-colors hover:text-primary"
+                                    >
+                                        <Icon
+                                            name="mdi:open-in-new"
+                                            class="h-4 w-4"
+                                        />
+
+                                        Demo
+                                    </a>
                                 </div>
                             </div>
                         </div>
