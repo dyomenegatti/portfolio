@@ -1,16 +1,18 @@
 export const projects = [
     {
         id: 1,
-        image: '/images/projects/menu-flow.png',
-        title: 'MenuFlow',
-        description: 'Sistema de cardápio digital para restaurantes, com gerenciamento de produtos, categorias e pedidos.',
+        image: '/images/projects/bookaholics.gif',
+        title: 'Bookaholics',
+        description: 'Landing page de um clube do livro, com informações sobre o clube, funcionamento, livros lidos e como participar.',
         technologies: [
-            'Vue.js',
-            'Vuetify',
-            'Laravel',
-            'PostgreSQL',
+            'React',
+            'Vite',
+            'Tailwind',
+            'Lucide React',
+            'React Icons',
+            'Formspree'
         ],
-        github: 'https://github.com/dyomenegatti/menu-flow',
-        demo: 'https://menu-flow.com'
+        github: 'https://github.com/dyomenegatti/bookaholics',
+        demo: 'https://bookaholics-rho.vercel.app/'
     },
 ];

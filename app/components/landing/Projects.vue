@@ -23,13 +23,12 @@
                             :key="project.id"
                             class="rounded-2xl bg-card border border-fg/10"
                         >
-                            <div class="relative h-48 overflow-hidden rounded-t-2xl rounded-b-none">
+                            <div class="relative h-72 overflow-hidden rounded-t-2xl rounded-b-none">
                                 <img
                                     :src="project.image"
                                     :alt="project.title"
                                     class="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
                                 />
-
                             </div>
                             <div class="flex flex-col gap-4 p-6">
                                 <h3 class="text-lg font-semibold text-fg">
