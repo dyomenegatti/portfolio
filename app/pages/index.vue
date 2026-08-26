@@ -5,7 +5,7 @@
         <LandingStack />
         <LandingCareer />
         <LandingProjects />
-        <LandingSkills />
+        <LandingEducation />
         <LandingContact />
     </div>
 </template>

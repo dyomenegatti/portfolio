@@ -4,7 +4,7 @@
             <div class="grid grid-cols-1 gap-6 items-center">
                 <div class="flex flex-col items-center justify-center gap-6">
                     <BaseBadge class="uppercase py-2 px-4">
-                        Projects
+                        Projetos
                     </BaseBadge>
 
                     <div class="text-2xl text-fg">

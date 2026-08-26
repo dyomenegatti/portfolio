@@ -21,7 +21,7 @@ export const navigationLinks = [
     },
     {
         id: 5,
-        label: 'Habilidades',
-        href: '#skills',
+        label: 'Formações',
+        href: '#education',
     },
 ];

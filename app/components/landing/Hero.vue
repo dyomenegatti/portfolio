@@ -10,12 +10,11 @@
 
                     <div class="text-6xl">Olá, eu sou <span class="font-extrabold font-heading bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary">Dyovana</span></div>
 
-                    <div class="font-code text-secondary">Software Developer</div>
+                    <div class="font-code text-secondary">Software Engineer</div>
 
                     <div class="text-fg-2">
-                        Transformo ideias em produtos digitais completos, do backend à interface. 
-                        Desenvolvedora Full Stack apaixonada por criar soluções funcionais, intuitivas e bem 
-                        construídas, com atenção a cada detalhe.
+                        Desenvolvo aplicações web completas, atuando desde a construção de interfaces
+                        e experiências responsivas até APIs, regras de negócio e modelagem de dados.
                     </div>
 
                     <div class="flex items-center justify-center gap-2">
@@ -77,16 +76,16 @@
                             style="animation-delay: 1.5s"
                         >
                             <div class="flex h-9 w-9 items-center justify-center rounded-xl bg-emerald-50 font-heading text-sm font-bold text-emerald-500">
-                                Vue 
+                                FS 
                             </div>
             
                             <div>
                                 <p class="font-body text-xs font-semibold text-fg">
-                                    Stack
+                                    Full
                                 </p>
                 
                                 <p class="font-body text-xs text-muted">
-                                    principal
+                                    Stack
                                 </p>
                             </div>
                         </div>

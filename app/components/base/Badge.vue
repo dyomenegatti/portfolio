@@ -1,7 +1,7 @@
 <template>
     <span
         :class="[
-            'flex items-center rounded-full text-sm',
+            'flex items-center text-sm',
             variantClasses[variant]
         ]"
     >
@@ -20,7 +20,7 @@ defineProps({
 });
 
 const variantClasses = {
-  primary: 'bg-surface text-primary',
-  outlined: 'border border-gray-300'
+  primary: 'bg-surface text-primary rounded-full',
+  outlined: 'py-4 px-4 rounded-xl bg-surface-2/50'
 }
 </script>
