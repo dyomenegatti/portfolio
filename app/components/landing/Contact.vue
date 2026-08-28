@@ -21,12 +21,13 @@
                 <BaseIcon
                     :icon="item.icon"
                     color="var(--color-primary)"
+                    class="shrink-0"
                 />
-                <div class="flex flex-col">
-                    <div class="text-fg-2 text-sm">
+                <div class="flex flex-col min-w-0">
+                    <div class="text-fg-2 text-sm truncate">
                         {{ item.label }}
                     </div>
-                    <div class="text-fg text-md">
+                    <div class="text-fg text-md truncate">
                         {{ item.title }}
                     </div>
                 </div>

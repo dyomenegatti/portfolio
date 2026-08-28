@@ -80,16 +80,18 @@
 
           <div class="flex flex-col gap-3">
             <div class="text-fg-2">
-              Minha jornada na tecnologia começou por curiosidade: eu queria entender como os sistemas funcionavam por trás das interfaces. O que começou como um hobby se transformou em uma profissão e, principalmente, em uma vontade constante de aprender e construir soluções melhores.
+              Minha jornada na tecnologia começou por curiosidade: eu queria entender como os sistemas funcionavam 
+              por trás das interfaces. O que começou como um hobby virou profissão e, principalmente, uma vontade constante 
+              de aprender e construir soluções melhores.
             </div>
             <div class="text-fg-2">
-              Hoje, atuo como Software Engineer com foco em desenvolvimento Full Stack, construindo aplicações web desde a interface até o backend. Tenho experiência com Vue.js, React, TypeScript, Laravel, PHP e PostgreSQL, trabalhando com APIs REST, autenticação, regras de negócio e integração entre diferentes camadas da aplicação.
+              Gosto de entender o problema como um todo: da experiência do usuário à arquitetura, das regras de negócio à 
+              implementação. Para mim, desenvolver software não é só fazer uma funcionalidade funcionar, mas entender como 
+              todas as partes se conectam para formar uma solução consistente.
             </div>
             <div class="text-fg-2">
-              Gosto de entender o problema como um todo: da experiência do usuário à arquitetura, das regras de negócio à implementação. Para mim, desenvolver software não é apenas construir uma interface ou fazer uma funcionalidade funcionar, mas entender como todas as partes se conectam para criar uma solução consistente.
-            </div>
-            <div class="text-fg-2">
-              Acredito que bons softwares precisam ser bem estruturados, acessíveis, performáticos e fáceis de evoluir. É esse equilíbrio entre tecnologia, produto e experiência que busco levar para tudo o que construo.
+              Busco esse equilíbrio entre tecnologia, produto e experiência em tudo que construo, sempre estruturando código 
+              que seja acessível, performático e fácil de evoluir.
             </div>
           </div>
         </div>

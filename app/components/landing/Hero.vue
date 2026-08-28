@@ -13,8 +13,7 @@
                     <div class="font-code text-secondary">Software Engineer</div>
 
                     <div class="text-fg-2">
-                        Desenvolvo aplicações web completas, atuando desde a construção de interfaces
-                        e experiências responsivas até APIs, regras de negócio e modelagem de dados.
+                        Desenvolvo aplicações web completas, do front-end ao back-end, unindo interfaces responsivas, APIs robustas e modelagem de dados para criar produtos que funcionam bem de ponta a ponta.
                     </div>
 
                     <div class="flex items-center justify-center gap-2">

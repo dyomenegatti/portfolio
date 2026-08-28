@@ -11,8 +11,6 @@ export const stacks = [
             'TypeScript', 
             'HTML5', 
             'CSS/SASS/SCSS', 
-            'Vite', 
-            'Webpack', 
             'Vuetify', 
             'TailwindCSS'
         ]
@@ -50,17 +48,24 @@ export const stacks = [
     },
     {
         id: 5,
+        name: 'Ferramentas',
+        stacks: [ 
+            'Docker', 
+            'Vite', 
+            'Webpack'
+        ]
+    },
+    {
+        id: 6,
         name: 'Engenharia de Software',
         stacks: [
             'Arquitetura de Software', 
-            'Microfrontends', 
             'Componentização', 
             'Clean Code', 
             'Code Review', 
             'Git/Git Flow', 
             'Documentação Técnica', 
             'Acessibilidade (ARIA)', 
-            'Docker', 
             'Scrum', 
             'Kanban'
         ]

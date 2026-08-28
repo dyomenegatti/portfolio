@@ -4,7 +4,7 @@ Portfolio pessoal desenvolvido com **Nuxt 4**, com foco em apresentar meus proje
 
 ---
 
-## 🚀 Tecnologias
+## Tecnologias
 
 * **Nuxt 4**
 * **Vue.js**
@@ -15,7 +15,7 @@ Portfolio pessoal desenvolvido com **Nuxt 4**, com foco em apresentar meus proje
 
 ---
 
-## 📁 Estrutura do projeto
+## Estrutura do projeto
 
 A aplicação segue uma estrutura organizada por responsabilidade:
 
@@ -36,7 +36,7 @@ app/
 
 ---
 
-## ⚙️ Instalação
+## Instalação
 
 Clone o repositório:
 
@@ -58,7 +58,7 @@ npm install
 
 ---
 
-## 💻 Desenvolvimento
+## Desenvolvimento
 
 Inicie o servidor de desenvolvimento:
 
@@ -74,7 +74,7 @@ http://localhost:3000
 
 ---
 
-## 📦 Build
+## Build
 
 Para gerar a versão de produção:
 
@@ -90,7 +90,7 @@ npm run preview
 
 ---
 
-## ☁️ Deploy
+## Deploy
 
 O projeto utiliza **Vercel** para hospedagem e deploy contínuo.
 
@@ -122,14 +122,4 @@ A Vercel realiza o build e disponibiliza automaticamente a nova versão.
 
 ---
 
-## 🌐 Domínio
-
-O projeto utiliza um domínio personalizado configurado na Vercel.
-
-O domínio é independente da hospedagem do projeto, permitindo que o código continue sendo gerenciado pelo GitHub e hospedado pela Vercel.
-
----
-
-## 📜 Licença
-
-Este projeto é de uso pessoal e foi desenvolvido como parte do meu portfólio profissional.
+*Code by [Dyovana Menegatti](https://www.linkedin.com/in/dyomenegatti/).*

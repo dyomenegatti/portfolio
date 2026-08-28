@@ -23,17 +23,20 @@
                             :key="project.id"
                             class="rounded-2xl bg-card border border-fg/10"
                         >
-                            <div class="relative h-72 overflow-hidden rounded-t-2xl rounded-b-none">
-                                <img
-                                    :src="project.image"
-                                    :alt="project.title"
-                                    class="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
-                                />
-                            </div>
                             <div class="flex flex-col gap-4 p-6">
-                                <h3 class="text-lg font-semibold text-fg">
-                                    {{ project.title }}
-                                </h3>
+                                <div class="flex items-center justify-between gap-2">
+                                    <h3 class="text-lg font-semibold text-fg">
+                                        {{ project.title }}
+                                    </h3>
+
+                                    <span
+                                        v-if="getStatus(project.status).label"
+                                        class="rounded-full px-3 py-1 text-xs font-medium whitespace-nowrap"
+                                        :class="getStatus(project.status).class"
+                                    >
+                                        {{ getStatus(project.status).label }}
+                                    </span>
+                                </div>
 
                                 <p class="text-sm leading-relaxed text-fg-2">
                                     {{ project.description }}
@@ -64,6 +67,7 @@
                                         GitHub
                                     </a>
                                     <a
+                                        v-if="project.demo"
                                         :href="project.demo"
                                         target="_blank"
                                         rel="noopener noreferrer"
@@ -87,6 +91,20 @@
 </template>
 
 <script setup>
-import { careerItems } from '~/data/career';
 import { projects } from '~/data/projects';
+
+const statusStyles = {
+    'done': {
+        label: 'Finalizado',
+        class: 'bg-green-500/15 text-green-400'
+    },
+    'in-progress': {
+        label: 'Em desenvolvimento',
+        class: 'bg-amber-500/15 text-amber-400'
+    }
+};
+
+function getStatus(status) {
+    return statusStyles[status] ?? { label: '', class: '' };
+}
 </script>
