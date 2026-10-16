@@ -18,11 +18,8 @@
         </div>
 
         <div class="flex items-center gap-3">
-            <a
-                href="mailto:seuemail@email.com?subject=Contato%20pelo%20portfólio"
-                class="inline-flex"
-            >
-                <BaseButton>
+            <a :href="mailtoLink" class="inline-flex">
+                <BaseButton variant="ghost">
                     Fale comigo
                     <Icon name="mdi:arrow-right"/>
                 </BaseButton>
@@ -33,4 +30,9 @@
 
 <script setup>
 import { navigationLinks } from '~/data/navigationLinks';
+
+const email = 'dyomenegattidm@gmail.com';
+const subject = encodeURIComponent('Contato pelo portfólio');
+const body = encodeURIComponent('Olá, Dyovana! Vi seu portfólio e gostaria de conversar sobre...');
+const mailtoLink = `mailto:${email}?subject=${subject}&body=${body}`;
 </script>

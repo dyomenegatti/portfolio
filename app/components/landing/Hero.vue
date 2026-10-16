@@ -18,10 +18,7 @@
 
                     <div class="flex items-center justify-center gap-2">
                         <BaseButton @click="scrollToProjects"> Ver Projetos </BaseButton>
-                        <a
-                            href="mailto:seuemail@email.com?subject=Contato%20pelo%20portfólio"
-                            class="inline-flex"
-                        >
+                        <a :href="mailtoLink" class="inline-flex">
                             <BaseButton variant="ghost">
                                 Fale comigo
                                 <Icon name="mdi:arrow-right"/>
@@ -46,8 +43,11 @@
         
                         <div class="h-80 w-72 overflow-hidden rounded-3xl border-4 border-card shadow-[0_24px_64px_rgba(91,78,248,0.15)] md:h-96 md:w-80">
                             <img
-                                src="/images/D-3.JPEG"
-                                alt="Ana Luiza — Front-End Developer"
+                                src="/images/dyovana-menegatti.webp"
+                                alt="Dyovana Menegatti, Software Engineer"
+                                width="640"
+                                height="853"
+                                fetchpriority="high"
                                 class="h-full w-full object-cover"
                             />
                         </div>
@@ -98,6 +98,11 @@
 
 <script setup>
 import { contactLinks } from '~/data/contactLinks';
+
+const email = 'dyomenegattidm@gmail.com';
+const subject = encodeURIComponent('Contato pelo portfólio');
+const body = encodeURIComponent('Olá, Dyovana! Vi seu portfólio e gostaria de conversar sobre...');
+const mailtoLink = `mailto:${email}?subject=${subject}&body=${body}`;
 
 function openLink(url) {
     window.open(url, '_blank');
