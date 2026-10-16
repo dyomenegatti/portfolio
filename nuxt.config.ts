@@ -8,7 +8,11 @@ export default defineNuxtConfig({
 
   app: {
     head: {
+      htmlAttrs: { lang: 'pt-BR' },
       title: 'Dyovana',
+      meta: [
+        { name: 'description', content: 'Portfólio de Dyovana, Software Engineer full stack. Aplicações web completas com Vue, Laravel e PostgreSQL.' }
+      ],
       link: [
         {
           rel: 'icon',
