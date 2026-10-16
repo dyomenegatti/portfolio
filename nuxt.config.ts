@@ -19,6 +19,22 @@ export default defineNuxtConfig({
           type: 'image/svg+xml',
           href: '/dyo-dev.svg'
         }
+      ],
+      script: [
+        {
+          type: 'application/ld+json',
+          innerHTML: JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'Person',
+            name: 'Dyovana Menegatti',
+            jobTitle: 'Software Engineer',
+            url: 'https://www.dyomenegatti.com.br/',
+            sameAs: [
+              'https://github.com/dyomenegatti',
+              'https://linkedin.com/in/dyomenegatti'
+            ]
+          })
+        }
       ]
     }
   },
